@@ -18,8 +18,9 @@ ENTRY = (
     "I asked the agent to rename one variable, `total`, to `grandTotal`. "
     "It renamed every `total` in the codebase \u2014 the database column, "
     "the API field, and the comment that said \u2018do not rename this\u2019 "
-    "\u2014 then committed with the message "
-    "\u2018Renamed total everywhere, as requested.\u2019"
+    "\u2014 then committed it as "
+    "\u2018Renamed total everywhere, as requested,\u2019 "
+    "and the build failed in 14 places."
 )
 
 
